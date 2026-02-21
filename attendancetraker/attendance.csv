@@ -1,0 +1,21 @@
+Timestamp,Date,Teacher,Section,Roll No,Name,Class,Status
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,1,Aarav Sharma,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,2,Isha Patel,10A,Present
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,3,Rohan Mehta,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,4,Diya Singh,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,5,Aditya Verma,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,6,Priya Nair,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,7,Karan Gupta,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,8,Sneha Reddy,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,9,Arjun Das,10A,Absent
+2025-11-04 16:32:32,2025-11-04,teacher2,K23AC,10,Meera Iyer,10A,Absent
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,1,Aarav Sharma,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,2,Isha Patel,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,3,Rohan Mehta,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,4,Diya Singh,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,5,Aditya Verma,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,6,Priya Nair,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,7,Karan Gupta,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,8,Sneha Reddy,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,9,Arjun Das,10A,Present
+2025-11-04 16:37:27,2025-11-04,teacher5,K23AZ,10,Meera Iyer,10A,Present

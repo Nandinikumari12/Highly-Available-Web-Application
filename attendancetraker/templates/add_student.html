@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Student</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container mt-5">
+    <h3>Add Student</h3>
+    <form method="POST">
+      <div class="mb-3">
+        <label>Roll No</label>
+        <input type="text" name="roll" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Name</label>
+        <input type="text" name="name" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Class</label>
+        <input type="text" name="cls" class="form-control" required>
+      </div>
+      {% if error %}
+        <div class="text-danger">{{ error }}</div>
+      {% endif %}
+      <button class="btn btn-success">Add Student</button>
+    </form>
+  </div>
+</body>
+</html>
